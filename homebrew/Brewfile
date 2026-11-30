@@ -1,3 +1,4 @@
+brew "nohajc/anylinuxfs/anylinuxfs", trusted: true
 brew "bat"
 brew "colima"
 brew "docker"
