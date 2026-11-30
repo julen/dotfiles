@@ -15,16 +15,16 @@ info() {
   printf "\n==> %s\n" "$1"
 }
 
-# ---- macOS
-
-info "Running macOS setup"
-
-"$ROOT_DIR/macos/setup.sh"
-
 # ---- Dotfiles
 
 info "Linking dotfiles"
 
 "$ROOT_DIR/dotfiles.sh" install
+
+# ---- macOS
+
+info "Running macOS setup"
+
+"$ROOT_DIR/macos/setup.sh"
 
 info "Setup complete"

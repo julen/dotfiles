@@ -43,7 +43,7 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 info "Installing Brewfile packages"
 
 brew update
-brew bundle --file "$ROOT_DIR/Brewfile"
+brew bundle --global
 
 # ---- macOS defaults
 
