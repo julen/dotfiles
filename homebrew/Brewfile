@@ -14,12 +14,12 @@ brew "proto"
 brew "ripgrep"
 brew "yt-dlp"
 
-cask "crmne/tap/spotifast"
-cask "dannystewart/apps/volumehud", trusted: true
 cask "ghostty"
-cask "grishka/grishka/neardrop", trusted: true
 cask "imageoptim"
+cask "grishka/grishka/neardrop", trusted: true
 cask "pearcleaner"
 cask "raycast"
+cask "crmne/tap/spotifast"
 cask "transmission"
 cask "vlc"
+cask "dannystewart/apps/volumehud", trusted: true
